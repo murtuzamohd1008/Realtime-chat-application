@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+#allUserArea::-webkit-scrollbar{
+    display: none;
+
+}
+#allUserArea{
+    scrollbar-width: none;
+}
+#allUserArea{
+     -ms-overflow-style: none;
+}
+
+
+#messageArea::-webkit-scrollbar{
+    display: none;
+
+}
+#messageArea{
+    scrollbar-width: none;
+}
+#messageArea{
+     -ms-overflow-style: none;
+}
+
